@@ -5,9 +5,9 @@
   "description": "Query, render and edit DWG and DXF drawings on your own machine. No AutoCAD, Docker or Python required.",
   "author": {
     "name": "Dmytro Vakulenko",
-    "url": "https://cad-drawing.dmytro-prototypes.net"
+    "url": "https://dmytro-prototypes.net/products/drawing-mcp-server"
   },
-  "homepage": "https://cad-drawing.dmytro-prototypes.net",
+  "homepage": "https://dmytro-prototypes.net/products/drawing-mcp-server",
   "repository": "https://github.com/dimitrovakulenko/cad-drawing-claude-plugin",
   "keywords": [
     "dwg",

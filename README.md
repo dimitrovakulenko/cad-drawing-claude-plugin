@@ -86,7 +86,11 @@ shared between them.
 
 ## Links
 
-- Product and documentation: <https://cad-drawing.dmytro-prototypes.net>
-- [Privacy](https://cad-drawing.dmytro-prototypes.net/privacy)
-- [Terms of Service](https://cad-drawing.dmytro-prototypes.net/terms)
-- Licence terms for the software itself: `LICENSE.html` in this folder
+- Product page and documentation:
+  <https://dmytro-prototypes.net/products/drawing-mcp-server>
+- The hosted service this plugin is the local counterpart to:
+  <https://cad-drawing.dmytro-prototypes.net>
+- [Agreements for Drawing MCP Server](https://portal.dmytro-prototypes.net/legal?product=dwh-mcp)
+  — the licence, the platform terms and the product privacy addendum
+- [Shared Privacy Notice](https://portal.dmytro-prototypes.net/privacy)
+- The licence text also ships here as `LICENSE`

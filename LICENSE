@@ -1,0 +1,98 @@
+Drawing MCP Server (CAD Drawing Local)
+Licence terms for this software.
+
+The published copies of this agreement, the platform Terms of Service and the
+Shared Privacy Notice are at:
+
+  https://portal.dmytro-prototypes.net/legal?product=dwh-mcp
+  https://portal.dmytro-prototypes.net/privacy
+
+-------------------------------------------------------------------------------
+
+Drawing MCP Server — End User Licence Agreement
+Version 2026-10-25.2
+This product agreement covers Drawing MCP Server's local software and hosted drawing service. Shared account and billing rules are in the platform terms. Its privacy addendum explains local and hosted data processing.
+
+1. Who you are contracting with
+Drawing MCP Server is supplied by Dmytro Vakulenko, a freelance software developer established in Belgium, at Franklin Rooseveltlaan 19, Ghent, Belgium. Enterprise and VAT number BE 1018.539.293. Telephone +32 492 92 86 95. Email dmytro.vakulenko.mail@gmail.com — write there about anything in this agreement, including a complaint, and we will reply to the address you write from.
+In this agreement "we" and "us" mean that person, and "you" means the individual or organisation accepting it. Where a term applies only if you are a consumer — someone acting outside their trade, business or profession — it says so.
+
+2. What is supplied
+Drawing MCP Server lets an MCP client extract data from, edit and view supported CAD drawings. It includes the local executable we distribute and our hosted HTTPS service. It does not require AutoCAD. Autodesk, AutoCAD and DWG-related trademarks belong to their respective owners; this product is not endorsed by Autodesk.
+
+3. Local software and hosted access
+This agreement covers software obtained from our official distribution and access to our hosted endpoint. It does not grant redistribution or embedding rights to the underlying DWH SDK. Use only drawings you are entitled to process and share. You retain your drawing rights; we process them only to provide the requested service, storage and explicitly requested support.
+
+4. Grant and plans
+We grant you a non-exclusive, non-transferable licence to run the supplied executable on computers you control and use the hosted service through your own account. Your plan defines separate local and hosted allowances, cloud capacity and retention; current purchase details are shown at checkout. These are account/product entitlements, not rights to other products. Local files do not use cloud storage. The software remains ours and our licensors'.
+
+5. What you may not do — and what you may, whatever this says
+You may not:
+
+- redistribute, sell, rent, sublicense or publish the Software;
+
+- remove or alter its copyright or licence notices;
+
+- circumvent, disable or falsify the licence check, the device registration or the usage metering, or pass your credentials to other people so that they use the Software on your plan;
+
+- present a modified build as Drawing MCP Server, or distribute a build whose digest is not in a manifest we published.
+
+Rights this agreement does not take away. Nothing above restricts what Articles 5 and 6 of Directive 2009/24/EC give you as a lawful acquirer, and any term here that would is void to that extent. In particular you may make a back-up copy where that is necessary to use the Software; you may observe, study and test how it works while running it; and you may decompile it so far as that is indispensable to make independently created software interoperate with it. If interoperability is what you are after, ask us first — we would rather document the interface than have you take it apart.
+
+6. Open source components
+The Software includes third-party components under their own open source licences. Those licences govern those components, and where one grants you more than this agreement does, it wins. Ask us at dmytro.vakulenko.mail@gmail.com for the current list of components and their notices.
+
+7. Conformity — what the Software has to do
+We supply the Software in conformity with this agreement and with what you can reasonably expect of it. If it does not conform, you are entitled to have it brought into conformity, and where that fails, is disproportionate, is unduly delayed, or we do not do it, to a proportionate price reduction or to end the contract and be refunded. Once you pay for a plan, Directive (EU) 2019/770 gives you these rights by law and you benefit from the legal guarantee of conformity; while the alpha is free we commit to them anyway. Nothing in this agreement reduces them.
+What you can reasonably expect is shaped by what we say plainly: Drawing MCP Server is developing software, sold as such. It changes often, and an assistant can request a change you did not intend. Review what it does before you rely on it, and keep your drawings under version control or backup — the same care you would take with a colleague's edit.
+
+8. Updates
+For as long as you are entitled to the Software, we will supply the updates — including security updates — needed to keep it in conformity, and tell you about them. If you choose not to install an update we have made available and told you about, we are not responsible for a lack of conformity that the update alone would have fixed.
+
+9. Withdrawal
+You can submit a withdrawal online using Withdraw from a purchase. Enter or confirm your name, purchase details and confirmation email, review the statement and select Confirm withdrawal. No sign-in, reason or new agreement is required. We record the submission time and send a receipt containing your statement and that time. You may also withdraw by an unequivocal statement to the contact email above. Withdrawal concerns that purchase and any refund due; it is separate from deleting your account or cancelling future renewals.
+The 14-day consumer withdrawal right, instructions and optional model form in the shared Terms of Service apply to paid subscriptions. Starting access or accepting this agreement or a privacy notice does not waive that right.
+
+10. Drawings, rendering and storage
+Extraction and rendering have documented format and geometry limits. Unsupported entities, fonts or surfaces may be missing; inspect coverage diagnostics and verify results before relying on them. Edits are session-local unless an explicitly supported save operation says otherwise. Hosted file retention follows the policy selected at upload and your signed plan entitlement. This service is not a backup: retain your originals. Deleting a hosted file cannot be undone. The Drawing privacy addendum describes storage, cleanup, the AI host boundary and optional support reports.
+
+11. Our liability
+We are fully liable for death or personal injury caused by our negligence, for damage caused intentionally or by gross negligence, and for anything else the law does not permit us to limit — including our obligations under § 7.
+Where we fail to perform one of the main obligations of this agreement, our liability is not limited. For anything else, and except where we acted intentionally or with gross negligence, our liability is limited to the loss that was foreseeable and typical for a contract of this kind. Nothing here limits liability we cannot lawfully limit under the law of your country of residence.
+
+12. Term and ending it
+This licence runs while your account does. You may stop using the Software and delete it at any time. We may end this licence if you materially breach it and do not put the breach right within 14 days of us asking — for a breach of § 5 that is causing ongoing harm, we may suspend access immediately and tell you why. When the licence ends you must stop using the Software and remove it; § 4 (ownership), and §§ 11 and 13, survive.
+
+13. Law and disputes
+Belgian law applies. If you are a consumer, this does not deprive you of the mandatory protection of the country where you habitually reside. You may bring proceedings in that country or in Belgium; we may only sue you in the courts of your country of residence.
+First contact us about a complaint. A consumer may approach the Belgian federal Consumer Mediation Service (Service de Médiation pour le Consommateur / Consumentenombudsdienst), North Gate II, Boulevard du Roi Albert II 8 bte 1, 1000 Brussels — consumerombudsman.be, French-language contact +32 2 702 52 20, contact@mediationconsommateur.be. We are not obliged to participate in an out-of-court settlement procedure and do not commit in advance to doing so.
+
+14. Changes
+We may update this agreement as the product matures. A change to what you agreed to asks you to accept the new version before you can create a new key or connect a new device; connections you already have keep working. The version you accepted, and when, is recorded against your account.
+We may also change the Software itself, or what a plan includes, where there is a valid reason — a new technical environment, a security fix, more users to serve. It will not cost you extra, and we will tell you clearly and in advance. If a change makes the Software materially worse for you than only slightly, you may end this agreement free of charge within 30 days of being told or of the change taking effect, whichever is later, and we will refund the unused part of anything you paid — unless we keep the unmodified version available to you at no extra cost.
+
+Drawing MCP Server — Privacy Addendum
+Version 2026-10-25.3. Read with the shared privacy notice.
+
+Local and hosted processing
+Local stdio reads and processes drawings on your computer. Routine licensing sends credentials, device/build identifiers and usage counts, not drawing contents or local paths. Hosted HTTPS processes drawings on our Azure service: uploading, importing a URL or opening a stored file sends the drawing to that service. Your AI host receives requested query results, images and 3D geometry and controls onward processing under its own privacy terms. An attachment to a chat is not automatically uploaded to our server.
+
+Stored files
+Original DWG files are stored in a private Azure Blob container in a separate Drawing storage account in West Europe. Account-scoped metadata contains filename, size, random file ID, creation and last-activity timestamps, retention policy, expiry and upload/deletion state. URLs used for import, credentials and drawing contents are not retained in this metadata. Storage uses encryption at rest, HTTPS in transit, and service managed identity. Files are not publicly accessible.
+
+Session memory and edits
+Parsed drawings, edits and render scenes are held in server memory independently per MCP session. Temporary decoding copies are held in private container directories. Closing a session, inactivity cleanup or restarting the server removes session state; in-memory edits are not saved back to the stored source. Images and 3D geometry are sent to the viewer for display. Browser orbiting and zooming may use already-downloaded geometry without a server request.
+
+Retention
+New temporary uploads expire after 24 hours without server-side drawing activity. Existing temporary files keep their recorded deadline until drawing use or an explicit retention change renews it under the 24-hour policy. Opening, querying, rendering and editing renew that deadline; listing files and local 3D camera movement do not. The file manager displays expiry and lets you change a stored file's retention policy. Fixed periods are measured from the original upload and remain within your current plan's calendar-month maximum. Listing files and changing retention do not update the last-activity time. A selected deadline that has already elapsed is rejected. A downgrade does not shorten an existing file's original deadline, but may prevent further uploads above the new allowance. There is no permanent storage option.
+
+Deletion
+You can delete a stored drawing immediately in the file manager or through the deletion tool. Access is revoked and the service deletes the source, metadata and open cached copies; there is no product recovery or backup for deleted drawings. Expired files become inaccessible immediately; physical deletion is retried by cleanup and may be delayed by downtime, storage failures or a backlog. Revoking a connection or signing out does not delete stored drawings. Deleting the licensing account queues deletion of that account's hosted drawings. A worker scheduled every five minutes revokes file access and removes the source and metadata, retrying failures; session caches are then cleared by the Drawing server's cleanup. The erasure job repeats for seven days to catch uploads already in flight before credentials were revoked. You may also delete drawings directly before closing the account.
+
+Issue reports
+Only after your approval, the issue-reporting tool sends the report, supplied environment details and approved attachments to the product's separate Azure feedback service. A reporter address is included only when you explicitly opt into contact. Drawings, local files and logs are never attached automatically.
+Report contents, approved attachments, contact preferences and any opted-in address are kept in a private Azure Blob container for 90 days from submission. Access requires the operator's authenticated Azure account; no public download link or access token is emailed. Daily cleanup and an Azure lifecycle rule delete expired reports; physical deletion can be delayed by downtime or service failure and is retried. Legacy emails migrated to this store retain their original submission-based deadline. Account deletion does not by itself find reports, because reporting is independent of licensing and reports can be anonymous. Contact us with the report ID to request earlier deletion.
+The maintainer receives only a generic email notification with a fixed Azure Portal link. It contains no report title, body, report ID, attachments or reporter email. The feedback Table database holds IDs, payload hashes, delivery status and abuse counters, not report contents. Deduplication metadata is cleaned after one year and rate-limit counters after 14 days.
+
+Purpose and choices
+Hosted drawing processing and storage supply the service you request. Security and quota controls protect it from abuse. Support processing responds to the issue you choose to report; optional contact permission is separate. Do not upload drawings you are not entitled to share, including confidential or personal data without the necessary authority. The shared privacy notice supplies operator details, provider transfers and how to exercise your privacy rights.
