@@ -1,0 +1,14 @@
+{
+  "name": "cad-drawing-local",
+  "owner": {
+    "name": "Dmytro Vakulenko",
+    "url": "https://cad-drawing.dmytro-prototypes.net"
+  },
+  "description": "CAD Drawing Local — query, render and edit DWG files on your own machine.",
+  "plugins": [
+    {
+      "name": "cad-drawing-local",
+      "source": "./"
+    }
+  ]
+}

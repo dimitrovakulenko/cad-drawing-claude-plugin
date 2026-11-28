@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cad-drawing-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@dmytro-prototypes/cad-drawing-mcp-server@0.2.13"
+      ]
+    }
+  }
+}

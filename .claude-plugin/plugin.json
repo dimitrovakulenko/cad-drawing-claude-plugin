@@ -1,0 +1,21 @@
+{
+  "name": "cad-drawing-local",
+  "displayName": "CAD Drawing Local",
+  "version": "0.2.13",
+  "description": "Query, render and edit DWG and DXF drawings on your own machine. No AutoCAD, Docker or Python required.",
+  "author": {
+    "name": "Dmytro Vakulenko",
+    "url": "https://cad-drawing.dmytro-prototypes.net"
+  },
+  "homepage": "https://cad-drawing.dmytro-prototypes.net",
+  "repository": "https://github.com/dimitrovakulenko/cad-drawing-claude-plugin",
+  "keywords": [
+    "dwg",
+    "dxf",
+    "cad",
+    "drawing",
+    "render",
+    "autocad"
+  ],
+  "icon": "./logo.svg"
+}
